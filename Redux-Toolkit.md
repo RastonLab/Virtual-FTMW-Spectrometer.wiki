@@ -1,1 +1,1 @@
-## Redux Toolkit
+Redux Toolkit is used to provide centralized state between different components and routes withing the application. An official [Redux Toolkit tutorial](https://redux-toolkit.js.org/tutorials/quick-start) and a [FreeCodeCamp Redux Toolkit course](https://www.freecodecamp.org/news/learn-redux-toolkit-the-recommended-way-to-use-redux) was used to setup state in our application.
