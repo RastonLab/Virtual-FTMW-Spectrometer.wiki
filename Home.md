@@ -5,3 +5,4 @@ This wiki is intended for additional documentation to reduce the size of [README
 ### Installation guides
 
 ### Developer Information
+* [[Redux Toolkit | Redux-Toolkit]]
