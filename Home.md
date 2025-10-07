@@ -8,3 +8,4 @@ This wiki is intended for additional documentation to reduce the size of [README
 
 ### Developer Information
 * [[Redux Toolkit | Redux-Toolkit]]
+* [[SVGs | SVGs]]
