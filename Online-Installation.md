@@ -22,13 +22,13 @@ Next, we will set up our domain to work with GitHub Pages. This setup requires a
 | example.com | AAAA  |Auto | 2606:50c0:8001::153       |
 | example.com | AAAA  |Auto | 2606:50c0:8002::153       |
 | example.com | AAAA  |Auto | 2606:50c0:8003::153       |
-| ftir        | CNAME |Auto | github-username.github.io |
+| ftmw        | CNAME |Auto | github-username.github.io |
 
 The A and AAAA record IP addresses may change. To find the most recent please visit the official GitHub documentation: <https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site>
 
 Next, traverse to your fork on GitHub. Select **Actions**. Select **I understand my workflows, go ahead and enable them**.
 
-Next, we need to make some changes to the code to change the references to `ftir.rastonlab.org` to your domain (`ftir.example.com`). These changes need to occur in the following places:
+Next, we need to make some changes to the code to change the references to `ftmw.rastonlab.org` to your domain (`ftmw.example.com`). These changes need to occur in the following places:
 
 `package.json`
 
