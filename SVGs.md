@@ -1,6 +1,6 @@
 ## SVG Diagrams
 
-One of the major features of this project is the interactive SVG that students can use to learn more about the spectrometer. All SVG assets can be found in an accompanying [GitHub repository](https://github.com/RastonLab/Virtual-Instrument-Diagrams).
+One of the major features of this project is the interactive SVG that students can use to learn more about the spectrometer.
 
 ## SVG Optimization and Components
 
@@ -8,9 +8,11 @@ SVGs created in Inkscape have tags that are not supported in default React. Beca
 
 We have implemented a solution that automates the optimization and/ or translation from native SVG to `.jsx` (allows for finer-grain control using JavaScript). (For both of the commands listed below, `svgo.config.js` is used to change some of the default `SVGO` settings.)
 
-- To optimize tooltip SVGs, place the SVGs in the `src/images/tooltips/` directory and run `npm run svgo`.
+- To optimize instrument SVGs, place the SVGs in the `public/assets/svg/components/instrument` directory and run `npm run svgo`.
 
-- To optimize and translate the Instrument Window SVG, place the SVG into the `src/images/` directory and run `npm run svgr`. This command will remove the `.svg` file from the directory.
+- To optimize schematic SVGs, place the SVGs in the `public/assets/svg/components/schematic` directory and run `npm run svgo`.
+
+- To optimize and translate the Instrument Window SVG, place the SVG into the `public/assets/svg/components` directory and run `npm run svgr`. This command will remove the `.svg` file from the directory.
 
 ## SVG Interactivity and Animation
 
